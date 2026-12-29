@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AquaPure — RO Water Purifier Service & AMC in Madurai</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+:root{--ink:#07304a;--blue:#0284c7;--deep:#075985;--aqua:#22d3ee;--bg:#f0f9ff;--mut:#527084;--ok:#059669;--card:#fff;--line:#d7ecf7}
+body{background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}button{cursor:pointer;border:0}
+.top{background:var(--deep);color:#e0f2fe;text-align:center;padding:8px;font-size:13px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:28px;padding:16px 20px}
+.logo{font-size:26px;font-weight:900;color:var(--deep)}.logo span{color:var(--aqua)}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:650;color:#31566b}.links button{background:none;font:inherit;color:inherit}
+.links button.active{color:var(--blue);border-bottom:3px solid var(--aqua)}
+.cta{background:linear-gradient(135deg,var(--blue),#06b6d4);color:#fff;padding:12px 20px;border-radius:999px;font-weight:800;box-shadow:0 8px 20px #0284c733}
+.cta:hover{transform:translateY(-1px)}.ghost{background:#fff;color:var(--deep);border:1.5px solid #bae6fd;padding:11px 18px;border-radius:999px;font-weight:800}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}.page{display:none}.page.show{display:block}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:64px 0 52px}
+.eyebrow{color:var(--blue);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.03;letter-spacing:-.03em;margin:14px 0}
+h1 em{color:var(--blue);font-style:normal}.lead{font-size:18px;line-height:1.65;color:var(--mut);max-width:560px}
+.actions{display:flex;gap:12px;margin:28px 0 22px;flex-wrap:wrap}.trust{display:flex;gap:18px;flex-wrap:wrap;color:#31566b;font-weight:700;font-size:14px}
+.visual{background:linear-gradient(160deg,#e0f2fe,#cffafe);border:1px solid #bae6fd;border-radius:32px;padding:28px;min-height:430px;position:relative;overflow:hidden}
+.drop{font-size:150px;text-align:center;line-height:1.1;filter:drop-shadow(0 18px 20px #0284c733)}
+.purifier{margin:8px auto 0;background:#fff;border-radius:24px;padding:20px;max-width:340px;box-shadow:0 18px 40px #07598522;text-align:center}
+.purifier b{font-size:20px}.tds{display:flex;justify-content:center;gap:10px;margin-top:14px}.tds div{background:#ecfeff;border-radius:14px;padding:10px 14px}.tds strong{display:block;color:var(--blue);font-size:20px}
+.badge{position:absolute;background:#fff;border-radius:999px;padding:9px 14px;font-weight:800;box-shadow:0 10px 24px #07598522;font-size:13px}
+.b1{top:24px;left:24px}.b2{bottom:24px;right:24px;color:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:10px 0 58px}
+.stat,.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 8px 24px #0759850d}
+.stat strong{font-size:32px;color:var(--deep);display:block}.stat span{color:var(--mut)}
+section{padding:54px 0}h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;margin:10px 0 12px}.sub{color:var(--mut);line-height:1.65;max-width:680px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.icon{font-size:34px;margin-bottom:14px}
+.card h3{font-size:20px;margin-bottom:8px}.card p{color:var(--mut);line-height:1.6}.price{font-size:28px;font-weight:900;color:var(--deep);margin:14px 0}
+.card ul{list-style:none;padding:0;color:#31566b;line-height:2}.card li:before{content:"✓ ";color:var(--ok);font-weight:900}
+.pop{border:2px solid var(--blue);position:relative}.tag{position:absolute;top:-13px;left:22px;background:var(--blue);color:#fff;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}.step{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--line)}
+.num{width:38px;height:38px;border-radius:50%;background:#e0f2fe;color:var(--blue);display:grid;place-items:center;font-weight:900;margin-bottom:12px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.areas span{background:#fff;border:1px solid #bae6fd;padding:9px 14px;border-radius:999px;font-weight:700}
+.faq{margin-top:26px}.faq button{width:100%;text-align:left;background:#fff;border:1px solid var(--line);padding:18px 20px;border-radius:16px;font-weight:800;font-size:16px;margin-bottom:10px;color:var(--ink)}
+.faq p{display:none;background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 16px 16px;padding:0 20px 18px;color:var(--mut);line-height:1.65;margin:-10px 0 10px}
+.faq p.open{display:block}
+.banner{background:linear-gradient(135deg,var(--deep),#0891b2);color:#fff;border-radius:30px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:24px;margin:30px 0 64px}
+.banner p{color:#cffafe;margin-top:8px;line-height:1.6}.banner .cta{background:#fff;color:var(--deep);white-space:nowrap}
+.formgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start;padding:52px 0 70px}
+form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 16px 40px #07598514}
+label{font-weight:750;font-size:14px;display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #cbd5e1;border-radius:13px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid #7dd3fc;border-color:var(--blue)}
+.err{color:#dc2626;font-size:13px;margin-top:5px;display:none}.success{display:none;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:16px;padding:18px;margin-top:18px;line-height:1.6}
+footer{background:#042f49;color:#bae6fd;padding:42px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer b{color:#fff;font-size:22px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,80px);background:#07304a;color:#fff;padding:14px 20px;border-radius:999px;font-weight:750;transition:.3s;z-index:50}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:860px){.hero,.formgrid{grid-template-columns:1fr}.grid3,.stats,.steps{grid-template-columns:1fr 1fr}.links{display:none}.banner{flex-direction:column;align-items:flex-start}}
+@media(max-width:540px){.grid3,.stats,.steps{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top">💧 Free water TDS test in Madurai this week · Same-day RO service slots available</div>
+<header><div class="nav"><a class="logo" href="#" onclick="go('home');return false">Aqua<span>Pure</span></a>
+<nav class="links"><button data-p="home" class="active" onclick="go('home')">Home</button><button data-p="service" onclick="go('service')">AMC Service</button><button data-p="contact" onclick="go('contact')">Contact</button></nav>
+<button class="cta" onclick="go('contact')">Book Free TDS Test</button></div></header>
+
+<main class="wrap">
+<!-- HOME -->
+<div class="page show" id="home">
+ <div class="hero"><div>
+  <div class="eyebrow">Madurai's RO service experts</div>
+  <h1>Clean, safe drinking water. <em>Serviced at your door.</em></h1>
+  <p class="lead">RO purifier repair, filter change and annual maintenance for homes across Madurai — transparent pricing, genuine filters and a 90-day service warranty.</p>
+  <div class="actions"><button class="cta" onclick="go('contact')">Book a Service Visit →</button><button class="ghost" onclick="go('service')">See AMC Plans</button></div>
+  <div class="trust"><span>⭐ 4.8 · 2,300+ reviews</span><span>🛡️ 90-day warranty</span><span>🕐 Same-day slots</span></div>
+ </div>
+ <div class="visual"><div class="badge b1">✓ Genuine filters</div><div class="drop">💧</div>
+  <div class="purifier"><b>Your water, tested live</b><div class="tds"><div><strong>420</strong>Before TDS</div><div><strong>→</strong>&nbsp;</div><div><strong>68</strong>After TDS</div></div></div>
+  <div class="badge b2">✓ Safe to drink</div></div></div>
+
+ <div class="stats"><div class="stat"><strong>12,000+</strong><span>Homes serviced</span></div><div class="stat"><strong>45 min</strong><span>Average visit time</span></div><div class="stat"><strong>₹499</strong><span>Service visits from</span></div><div class="stat"><strong>4.8★</strong><span>Customer rating</span></div></div>
+
+ <section><div class="eyebrow">What we do</div><h2>Every purifier problem, solved in one visit</h2>
+ <p class="sub">No guesswork and no surprise bills. The technician tests your water first, shows you the readings, and only then recommends work.</p>
+ <div class="grid3">
+  <div class="card"><div class="icon">🔧</div><h3>RO Repair & Service</h3><p>Low flow, bad taste, leakage or motor noise — diagnosed and fixed at home.</p><div class="price">from ₹499</div><button class="ghost" onclick="pick('RO Repair & Service')">Book this →</button></div>
+  <div class="card"><div class="icon">🧪</div><h3>Filter Change</h3><p>Sediment, carbon, RO membrane and UV lamp replacement with genuine parts.</p><div class="price">from ₹899</div><button class="ghost" onclick="pick('Filter Change')">Book this →</button></div>
+  <div class="card"><div class="icon">📅</div><h3>Annual Maintenance (AMC)</h3><p>Year-round cover with scheduled services, free breakdown visits and priority slots.</p><div class="price">from ₹2,999/yr</div><button class="ghost" onclick="go('service')">See plans →</button></div>
+ </div></section>
+
+ <section><div class="eyebrow">How it works</div><h2>Booked in 2 minutes, fixed the same day</h2>
+ <div class="steps"><div class="step"><div class="num">1</div><b>Book a slot</b><p class="sub">Call or fill the 30-second form.</p></div>
+ <div class="step"><div class="num">2</div><b>Free TDS test</b><p class="sub">Technician tests water in front of you.</p></div>
+ <div class="step"><div class="num">3</div><b>Approve the price</b><p class="sub">Fixed quote before any work starts.</p></div>
+ <div class="step"><div class="num">4</div><b>90-day warranty</b><p class="sub">Same issue again? We fix it free.</p></div></div></section>
+
+ <section><div class="eyebrow">Reviews</div><h2>Madurai families trust AquaPure</h2><div class="grid3">
+  <div class="card"><p>⭐⭐⭐⭐⭐</p><p>“TDS reading showed 390. After service it was 72. Technician explained everything clearly.”</p><p><b>— Priya R., Anna Nagar</b></p></div>
+  <div class="card"><p>⭐⭐⭐⭐⭐</p><p>“Booked at 10 AM, purifier fixed by lunch. Price was exactly what they quoted.”</p><p><b>— Karthik M., KK Nagar</b></p></div>
+  <div class="card"><p>⭐⭐⭐⭐⭐</p><p>“AMC plan means I never have to remember filter dates. They call and come.”</p><p><b>— Lakshmi S., Tallakulam</b></p></div>
+ </div></section>
+
+ <div class="banner"><div><h2 style="color:#fff;margin:0">Not sure if your water is safe?</h2><p>Get a free TDS test at home. No obligation to buy anything.</p></div><button class="cta" onclick="go('contact')">Claim Free Test →</button></div>
+</div>
+
+<!-- SERVICE -->
+<div class="page" id="service">
+ <section><div class="eyebrow">AMC Service Plans</div><h2>One plan. Zero purifier worries for a year.</h2>
+ <p class="sub">Every AMC plan includes scheduled maintenance visits, free breakdown support and genuine filters. Pick the cover that matches your home.</p>
+ <div class="grid3">
+  <div class="card"><h3>Essential</h3><div class="price">₹2,999<span style="font-size:14px;color:var(--mut)">/year</span></div><ul><li>2 scheduled services</li><li>Sediment + carbon filter</li><li>Free TDS test every visit</li><li>Breakdown visit ₹199</li></ul><br><button class="ghost" onclick="pick('AMC Essential ₹2,999')">Choose Essential</button></div>
+  <div class="card pop"><span class="tag">MOST POPULAR</span><h3>Complete Care</h3><div class="price">₹4,499<span style="font-size:14px;color:var(--mut)">/year</span></div><ul><li>3 scheduled services</li><li>All filters + RO membrane</li><li>Unlimited free breakdown visits</li><li>Priority same-day slots</li><li>90-day parts warranty</li></ul><br><button class="cta" onclick="pick('AMC Complete Care ₹4,499')">Choose Complete Care</button></div>
+  <div class="card"><h3>Premium</h3><div class="price">₹6,999<span style="font-size:14px;color:var(--mut)">/year</span></div><ul><li>4 scheduled services</li><li>All filters, membrane + UV</li><li>Motor & pump cover included</li><li>Dedicated technician</li><li>Free purifier relocation</li></ul><br><button class="ghost" onclick="pick('AMC Premium ₹6,999')">Choose Premium</button></div>
+ </div></section>
+
+ <section><div class="eyebrow">Service areas</div><h2>We cover all of Madurai</h2>
+ <div class="areas"><span>Anna Nagar</span><span>KK Nagar</span><span>Tallakulam</span><span>Goripalayam</span><span>Mattuthavani</span><span>Thiruparankundram</span><span>Avaniapuram</span><span>Ellis Nagar</span><span>Simmakkal</span><span>Nagamalai</span></div></section>
+
+ <section><div class="eyebrow">FAQ</div><h2>Common questions</h2><div class="faq">
+  <button onclick="faq(this)">How often should RO filters be changed? +</button><p>Sediment and carbon filters every 6 months, RO membrane every 12–18 months depending on your water TDS. Your technician confirms exact dates after testing.</p>
+  <button onclick="faq(this)">Is the TDS test really free? +</button><p>Yes. We test input and output TDS in front of you and explain the readings. You only pay if you approve service work.</p>
+  <button onclick="faq(this)">Which purifier brands do you service? +</button><p>Kent, Aquaguard, Pureit, Livpure, AO Smith, Blue Star and most local RO models.</p>
+  <button onclick="faq(this)">What does the 90-day warranty cover? +</button><p>If the same fault returns within 90 days of a paid repair, the revisit and labour are free.</p>
+ </div></section>
+ <div class="banner"><div><h2 style="color:#fff;margin:0">Still deciding?</h2><p>Talk to us first — we will recommend only what your water actually needs.</p></div><button class="cta" onclick="go('contact')">Talk to AquaPure →</button></div>
+</div>
+
+<!-- CONTACT -->
+<div class="page" id="contact"><div class="formgrid">
+ <div><div class="eyebrow">Book a visit</div><h2>Get your free TDS test</h2>
+ <p class="sub">Fill this short form and we will call you back within 30 minutes (9 AM–8 PM) to confirm your slot.</p><br>
+ <div class="card"><p>📞 <b>+91 98765 43210</b></p><p>✉️ care@aquapure.example</p><p>📍 42, Bypass Road, Madurai</p><p>🕐 Open all 7 days · 8 AM–9 PM</p></div></div>
+ <form id="lead" novalidate><h3 style="font-size:22px">Request a callback</h3>
+  <label>Your name *</label><input id="name" placeholder="e.g. Divya"><div class="err" id="e-name">Please enter your name.</div>
+  <label>Mobile number *</label><input id="phone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"><div class="err" id="e-phone">Enter a valid 10-digit mobile number.</div>
+  <label>Service needed</label><select id="serviceSel"><option>Free TDS Test</option><option>RO Repair & Service</option><option>Filter Change</option><option>AMC Essential ₹2,999</option><option>AMC Complete Care ₹4,499</option><option>AMC Premium ₹6,999</option></select>
+  <label>Area in Madurai</label><select id="area"><option>Anna Nagar</option><option>KK Nagar</option><option>Tallakulam</option><option>Mattuthavani</option><option>Thiruparankundram</option><option>Other</option></select>
+  <label>Preferred time</label><select id="time"><option>Today — as soon as possible</option><option>Tomorrow morning</option><option>Tomorrow evening</option><option>This weekend</option></select>
+  <label>Anything we should know? (optional)</label><textarea id="note" rows="3" placeholder="e.g. Water flow is very slow since yesterday"></textarea>
+  <br><button class="cta" style="width:100%;padding:15px" type="submit">Request Callback →</button>
+  <div class="success" id="success"></div>
+ </form>
+</div></div>
+</main>
+<footer><div class="wrap foot"><div><b>AquaPure</b><p>RO service & AMC · Madurai</p></div><p>Demo prototype for UI/UX portfolio. Prices and reviews are illustrative.</p></div></footer>
+<div class="toast" id="toast"></div>
+<script>
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('show'));document.getElementById(id).classList.add('show');
+document.querySelectorAll('.links button').forEach(b=>b.classList.toggle('active',b.dataset.p===id));window.scrollTo({top:0,behavior:'smooth'})}
+function pick(s){go('contact');const sel=document.getElementById('serviceSel');[...sel.options].forEach(o=>{if(o.text===s)sel.value=o.text});toast(s+' selected — just add your number')}
+function faq(btn){btn.nextElementSibling.classList.toggle('open')}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200)}
+document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();
+const name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim();
+let ok=true;
+document.getElementById('e-name').style.display=name?'none':'block';if(!name)ok=false;
+const valid=/^[6-9]\d{9}$/.test(phone);document.getElementById('e-phone').style.display=valid?'none':'block';if(!valid)ok=false;
+if(!ok)return;
+const s=document.getElementById('success');s.style.display='block';
+s.innerHTML='✅ <b>Thanks, '+name+'!</b> Your <b>'+document.getElementById('serviceSel').value+'</b> request for <b>'+document.getElementById('area').value+'</b> is received. We will call <b>+91 '+phone+'</b> within 30 minutes to confirm your slot.';
+toast('Callback requested ✓');e.target.querySelector('button[type=submit]').textContent='Request Sent ✓';});
+</script></body></html>
